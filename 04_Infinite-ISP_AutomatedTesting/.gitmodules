@@ -1,0 +1,6 @@
+[submodule "Infinite-ISP_ReferenceModel"]
+	path = Infinite-ISP_ReferenceModel
+	url = https://github.com/10x-Engineers/Infinite-ISP_ReferenceModel.git
+[submodule "Infinite-ISP_RTL"]
+	path = Infinite-ISP_RTL
+	url = https://github.com/10x-Engineers/Infinite-ISP_RTL.git

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_seq_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_seq_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="458,246.307 ns"></ZoomStartTime>
+      <ZoomEndTime time="459,018.739 ns"></ZoomEndTime>
+      <Cursor1Time time="458,890.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="183"></NameColumnWidth>
+      <ValueColumnWidth column_width="81"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="29" />
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/pclk">
+      <obj_property name="ElementShortName">pclk</obj_property>
+      <obj_property name="ObjectShortName">pclk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/rst_n">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_href">
+      <obj_property name="ElementShortName">in_href</obj_property>
+      <obj_property name="ObjectShortName">in_href</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_vsync">
+      <obj_property name="ElementShortName">in_vsync</obj_property>
+      <obj_property name="ObjectShortName">in_vsync</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_raw">
+      <obj_property name="ElementShortName">in_raw[9:0]</obj_property>
+      <obj_property name="ObjectShortName">in_raw[9:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_href_rgb">
+      <obj_property name="ElementShortName">in_href_rgb</obj_property>
+      <obj_property name="ObjectShortName">in_href_rgb</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_vsync_rgb">
+      <obj_property name="ElementShortName">in_vsync_rgb</obj_property>
+      <obj_property name="ObjectShortName">in_vsync_rgb</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_r">
+      <obj_property name="ElementShortName">in_r[9:0]</obj_property>
+      <obj_property name="ObjectShortName">in_r[9:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_g">
+      <obj_property name="ElementShortName">in_g[9:0]</obj_property>
+      <obj_property name="ObjectShortName">in_g[9:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/in_b">
+      <obj_property name="ElementShortName">in_b[9:0]</obj_property>
+      <obj_property name="ObjectShortName">in_b[9:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/out_href">
+      <obj_property name="ElementShortName">out_href</obj_property>
+      <obj_property name="ObjectShortName">out_href</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/out_vsync">
+      <obj_property name="ElementShortName">out_vsync</obj_property>
+      <obj_property name="ObjectShortName">out_vsync</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/out_y">
+      <obj_property name="ElementShortName">out_y[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_y[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/out_u">
+      <obj_property name="ElementShortName">out_u[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_u[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/isp_top_i0/out_v">
+      <obj_property name="ElementShortName">out_v[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_v[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/scale_pclk1">
+      <obj_property name="ElementShortName">scale_pclk1</obj_property>
+      <obj_property name="ObjectShortName">scale_pclk1</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/out_pclk">
+      <obj_property name="ElementShortName">out_pclk</obj_property>
+      <obj_property name="ObjectShortName">out_pclk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/out_href">
+      <obj_property name="ElementShortName">out_href</obj_property>
+      <obj_property name="ObjectShortName">out_href</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/out_vsync">
+      <obj_property name="ElementShortName">out_vsync</obj_property>
+      <obj_property name="ObjectShortName">out_vsync</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/out_r">
+      <obj_property name="ElementShortName">out_r[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_r[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/out_g">
+      <obj_property name="ElementShortName">out_g[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_g[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/out_b">
+      <obj_property name="ElementShortName">out_b[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_b[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/scale_pclk2">
+      <obj_property name="ElementShortName">scale_pclk2</obj_property>
+      <obj_property name="ObjectShortName">scale_pclk2</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/out_pclk2">
+      <obj_property name="ElementShortName">out_pclk2</obj_property>
+      <obj_property name="ObjectShortName">out_pclk2</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/out_href2">
+      <obj_property name="ElementShortName">out_href2</obj_property>
+      <obj_property name="ObjectShortName">out_href2</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_seq_top/inst_infinite_isp/out_vsync2">
+      <obj_property name="ElementShortName">out_vsync2</obj_property>
+      <obj_property name="ObjectShortName">out_vsync2</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/out_r2">
+      <obj_property name="ElementShortName">out_r2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_r2[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/out_g2">
+      <obj_property name="ElementShortName">out_g2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_g2[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_seq_top/inst_infinite_isp/out_b2">
+      <obj_property name="ElementShortName">out_b2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_b2[7:0]</obj_property>
+   </wvobject>
+</wave_config>
